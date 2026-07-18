@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atikilt Tera Market - Price Checker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #ecf0f1;
+        }
+        
+        header p {
+            font-size: 1.1rem;
+            color: #bdc3c7;
+        }
+        
+        .main-menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .menu-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 30px;
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            border: 2px solid transparent;
+        }
+        
+        .menu-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+            border-color: #3498db;
+        }
+        
+        .menu-card i {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #3498db;
+        }
+        
+        .menu-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .menu-card p {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+        
+        .market-info {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 40px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+        
+        .market-info h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .info-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .info-item h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .menu-card {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-shopping-cart"></i> Atikilt Tera Market</h1>
+            <p>Digital Price Checker - Find Your Products Quickly Without Crowds</p>
+        </header>
+        
+        <div class="main-menu">
+            <a href="seller_register.php" class="menu-card">
+                <i class="fas fa-user-plus"></i>
+                <h2>Seller Registration</h2>
+                <p>Register as a seller to list your products and prices</p>
+            </a>
+            
+            <a href="seller_login.php" class="menu-card">
+                <i class="fas fa-sign-in-alt"></i>
+                <h2>Seller Login</h2>
+                <p>Access your seller dashboard to manage products</p>
+            </a>
+            
+            <a href="buyer_search.php" class="menu-card">
+                <i class="fas fa-search"></i>
+                <h2>Buyer Search</h2>
+                <p>Search products by block and class number</p>
+            </a>
+            
+            <a href="market_map.php" class="menu-card">
+                <i class="fas fa-map-marked-alt"></i>
+                <h2>Market Map</h2>
+                <p>View market layout and seller locations</p>
+            </a>
+        </div>
+        
+        <div class="market-info">
+            <h2><i class="fas fa-info-circle"></i> How It Works</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <h3><i class="fas fa-store"></i> For Sellers</h3>
+                    <p>1. Register with your block and class number</p>
+                    <p>2. Add your products with prices</p>
+                    <p>3. Update prices in real-time</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3><i class="fas fa-shopping-basket"></i> For Buyers</h3>
+                    <p>1. Search by block (A, B, C, etc.)</p>
+                    <p>2. Search by class number (101, 102, etc.)</p>
+                    <p>3. Compare prices easily</p>
+                </div>
+                
+                <div class="info-item">
+                    <h3><i class="fas fa-map-signs"></i> Market Layout</h3>
+                    <p>• Block A: Vegetables</p>
+                    <p>• Block B: Fruits</p>
+                    <p>• Block C: Spices & Grains</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Atikilt Tera Market Price Checker System &copy; 2024</p>
+            <p>Designed to reduce crowding and make shopping easier</p>
+        </footer>
+    </div>
+</body>
+</html>
